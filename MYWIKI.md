@@ -1,1 +1,1 @@
-Welcome to the SpringCodeBase wiki!
+git remote set-url origin https://github.com/USERNAME/REPOSITORY.git--changing remote URL
